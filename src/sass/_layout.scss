@@ -1,0 +1,73 @@
+@use "./setting" as *;
+
+.banner-layout {
+    background-image: url("/assets/fond.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30vh;
+    position: relative;
+
+    .overlay {
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        background: rgba($color: white, $alpha: .95);
+    }
+
+    .content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+
+        h2 {
+            text-align: center;
+            font-weight: 600;
+            font-size: 2.5rem;
+        }
+
+        p {
+            color: rgba($color: #000000, $alpha: .7);
+        }
+    }
+}
+
+// 404 error page styles
+.error-page {
+    padding: 2rem 5rem 0 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    h2 {
+        font-size: 250px;
+        padding: 0;
+        background-image: url("/assets/fruit.jpeg");
+        color: transparent;
+        background-clip: text;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        line-height: 1;
+    }
+    p {
+        font-size: 35px;
+        font-weight: 600;
+        margin-bottom: .5rem;
+
+        span {
+            color: $vert;
+        }
+    }
+    span {
+        color: rgba($color: #000000, $alpha: .7);
+        width: 32%;
+        text-align: center;
+    }
+    .button-action {
+        margin-top: 2rem;
+    }
+}

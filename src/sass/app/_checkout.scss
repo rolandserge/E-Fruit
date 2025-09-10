@@ -1,0 +1,200 @@
+@use "../setting" as * ;
+
+
+.checkout-container {
+    display: grid;
+    grid-template-columns: 70% 30%;
+    gap: 1.5rem;
+    padding: 3rem 5em;
+
+    .billings-details {
+
+        p {
+            font-weight: 600;
+            font-size: 1.5rem;
+        }
+
+        .billing-forms {
+            margin-top: 1rem;
+
+             form {
+                
+                .form-card {
+                    display: flex;
+                    gap: 1rem;
+                    margin-bottom: 1.5rem;
+                    
+                    label {
+                        font-weight: 550;
+                    }
+
+                    div {
+                        display: flex;
+                        flex-direction: column;
+                        width: 50%;
+                        gap: .5rem;
+
+                        input, select {
+                            padding: .6rem 1rem;
+                            border-radius: 25px;
+                            border: 1px solid rgba(black, .3);
+                            outline: none;
+                        }
+                    }
+                }
+                .form-card-address {
+                    .address {
+                        font-weight: 550;
+                    }
+                    .address-delivery {
+                        display: flex;
+                        gap: 1rem;
+                        align-items: center;
+                        margin-top: .3rem;
+
+                        div {
+                            display: flex;
+                            width: 50%;
+                            gap: .5rem;
+                            border: 1px solid;
+                            padding: .5rem 1rem;
+                            border-radius: 20px;
+                            border: 1px solid rgba(black, .3);
+
+                            input {
+                                accent-color: $vert;
+                                width: 20px;
+                            }
+                        }
+                    }
+                }
+             }
+        }
+    }
+}
+
+// checkout (moyens de paiment de la facture)
+.paymentMode-container {
+    display: grid;
+    grid-template-columns: 68% 33%;
+    gap: 2rem;
+    padding: 3rem 4rem;
+
+    .infos-payement {
+
+        .title {
+            p {
+                font-size: 22px;
+                font-weight: 600;
+            }
+        }
+        .container-paiement {
+            margin: 1.5rem 0;
+
+            .card {
+                display: flex;
+                gap: .8rem;
+                border: 1px solid rgba(black, .1);
+                padding: .8rem 1rem;
+                border-radius: 10px;
+                margin-bottom: 1rem;
+
+                .radio-card {
+                    @include flex-center;
+                    height: max-content;
+
+                    input[type="radio"] {
+                        accent-color: $vert;
+                        height: 32px;
+                        width: 18px;
+                    }
+                }
+
+                .cash {
+                    cursor: pointer;
+                    display: flex;
+                    align-items: center;
+                    gap: .5rem;
+                    font-weight: 600;
+
+                    .icon {
+                        color: white;
+                        width: 35px;
+                        height: 35px;
+                    }
+                }
+
+                .creditCard {
+                    width: 100%;
+
+                    form {
+                        margin-top: 1rem;
+
+                        .form-card {
+                            margin-bottom: 1.3rem;
+                            display: flex;
+                            flex-direction: column;
+                            gap: .2rem;
+                            
+                            input {
+                                height: 7vh;
+                                border-radius: 25px;
+                                padding: 0 1rem;
+                                border: 1px solid rgba(black, .1);
+                                width: 100%;
+                                outline: none;
+
+                                &:focus {
+                                    border-color: $vert;
+                                    outline: none;
+                                }
+                            }
+                        }
+                        .form-card-flex {
+                            display: flex;
+                            gap: 1rem;
+                            margin-bottom: 1.3rem;
+
+                            div {
+                                display: flex;
+                                flex-direction: column;
+                                width: 100%;
+                                gap: .2rem;
+
+                                input {
+                                    height: 7vh;
+                                    border-radius: 25px;
+                                    padding: 0 1rem;
+                                    border: 1px solid rgba(black, .1);
+                                    width: 100%;
+                                    outline: none;
+
+                                    &:focus {
+                                        border-color: $vert;
+                                        outline: none;
+                                    }
+                                }
+                            }
+                        }
+                        .form-check {
+                            display: flex;
+                            align-items: center;
+                            gap: .5rem;
+                            margin-bottom: 1.5rem;
+
+                            input {
+                                accent-color: $vert;
+                                width: 17px;
+                                height: 17px;
+                            }
+                        }
+                        .form-action {
+                            margin-bottom: 1.5rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}

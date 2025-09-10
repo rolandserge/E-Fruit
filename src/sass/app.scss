@@ -1,0 +1,28 @@
+@use "./setting" as *;
+
+// component styles
+@use "./components/header";
+@use "./components/footer";
+@use "./components/button";
+@use "./components/categorie";
+@use "./components/product";
+@use "./components/todayDeals";
+@use "./components/galeries";
+
+// layout styles
+@use "./layout";
+
+
+// app styles import
+@use "./app/home";
+@use "./app/shop";
+@use "./app/shoppingCart";
+@use "./app/checkout";
+@use "./app/orderFinish";
+@use "./app/wishlist";
+@use "./app/trackOrder";
+@use "./app/contact";
+@use "./app/account";
+@use "./app/auth";
+@use "./app/comingSoon";
+@use "./app/detailProduit";

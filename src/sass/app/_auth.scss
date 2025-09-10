@@ -1,0 +1,216 @@
+@use "../setting" as * ;
+
+// Mise en page de la page de connexion
+.sign-auth {
+    padding: 1.3rem;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    height: 100vh;
+
+    .card-image {
+        width: 40%;
+        border-radius: 20px;
+        overflow: hidden;
+        height: 100%;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+    .forms-sign {
+        width: 50%;
+
+        form {
+
+            .title {
+                margin: 1.2rem 0;
+
+                p {
+                    font-size: 28px;
+                }
+                span {
+                    color: rgba($color: #000000, $alpha: .5);
+                    font-size: 15px;
+
+                    .email {
+                        color: $vert;
+                    }
+                }
+            }
+            // otp
+            .otp {
+                margin-top: 2.5rem;
+
+                .resend-code {
+                    text-align: center;
+                    margin-top: 2rem;
+                    
+                    button {
+                        text-decoration: underline;
+                        border: none;
+                        cursor: pointer;
+                        font-size: 16px;
+                        background: none;
+                    }
+                }
+            }
+            .form {
+                label {
+                    font-weight: 510;
+                    cursor: pointer;
+                }
+                input[type="text"], input[type="password"], input[type="number"], input[type="email"], select {
+                    height: 7vh;
+                    width: 100%;
+                    padding: 0 2.6rem 0 1rem;
+                    border-radius: 30px;
+                    outline: none;
+                    border: 1px solid rgba($color: #000000, $alpha: .1);
+                }
+
+                // sign up modification
+                .form-card-flex {
+                    display: flex;
+                    justify-content: space-between;
+                    gap: 1rem;
+                }
+                .form-card {
+                    display: flex;
+                    flex-direction: column;
+                    gap: .2rem;
+                    margin-bottom: 1rem;
+                    width: 100%;
+
+                    // sign complete sytle
+                    .file-card {
+                        // height: 15vh;
+                        width: 27%;
+                        border: 3px dotted rgba($color: #000000, $alpha: .1);
+                        border-radius: 7px;
+                        position: relative;
+                        
+                        .file-input {
+                            position: absolute;
+                            height: 100%;
+                            width: 100%;
+
+                            input {
+                                width: 100%;
+                                height: 100%;
+                                cursor: pointer;
+                                opacity: 0;
+                            }
+                        }
+                        .file-sub {
+                            padding: 1rem;
+                            @include flex-center;
+                            flex-direction: column;
+
+                            span {
+                                color: $vert;
+                            }
+                        }
+                    }
+
+                    .password {
+                        position: relative;
+
+                        .card-icon {
+                            cursor: pointer;
+                            position: absolute;
+                            @include flex-center;
+                            top: 25%;
+                            right: .8rem;
+                        }
+                    }
+                    .forgot {
+                        color: $vert;
+                        text-align: right;
+                        margin-top: .3rem;
+                    }
+                }
+            }
+            .action {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+                margin-top: 2rem;
+
+                button {
+                    cursor: pointer;
+                    border: none;
+                    color: white;
+                    border-radius: 30px;
+                    font-size: 16px;
+                    padding: .6rem 0;
+                    background: $vert;
+                }
+                .separator {
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                    align-items: center;
+                    gap: 1rem;
+
+                    .trait {
+                        border-bottom: 1px solid rgba($color: #000000, $alpha: .1);
+                        width: 100%;
+                    }
+                }
+                .google {
+                    background: white;
+                    color: black;
+                    border: 1px solid rgba($color: #000000, $alpha: .1);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: .7rem;
+
+                    .icon-card {
+                        @include flex-center;
+                    }
+                }
+                .noCompte {
+                    text-align: center;
+                }
+                .signIn {
+                    color: $vert;
+                    font-weight: 510;
+                }
+
+            }
+        }
+    }
+}
+// /assets/man-shopping.jpg
+
+// OTP code styles
+.otpContainer {
+    
+    .otpForms {
+        display: flex;
+        gap: 10px;
+        margin-top: .4rem;
+        margin-bottom: 2rem;
+
+        .otpInput {
+          width: 60px;
+          height: 60px;
+          text-align: center;
+          font-size: 24px;
+          border: 2px solid #ccc;
+          border-radius: 50%;
+          outline: none;
+          transition: border-color 0.3s;
+      
+          &:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+          }
+        }
+    }
+  
+  }
+  

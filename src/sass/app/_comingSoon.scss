@@ -1,0 +1,130 @@
+@use "../setting" as * ;
+
+.coming-soon-page {
+    display: grid;
+    grid-template-columns: 55% 45%;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    height: 100vh;
+
+    .soon-information {
+
+        .soon-head {
+            margin: 1.7rem 0;
+            p {
+                font-size: 20px;
+                color: rgba($color: #000000, $alpha: .7);
+            }
+            h2 {
+                width: 70%;
+                font-weight: 600;
+                font-size: 38px;
+                line-height: 1.1;
+                
+                span {
+                    color: $vert;
+                }
+            }
+        }
+        .soon-body {
+            
+            .soon-hour {
+                display: flex;
+                gap: 1rem;
+
+                div {
+                    display: flex;
+                    width: 150px;
+                    flex-direction: column;
+                    align-items: center;
+                    border-right: 2px solid rgba($color: #000000, $alpha: .1);
+
+                    p {
+                        font-size: 70px;
+                    }
+                    span {
+                        color: rgba($color: #000000, $alpha: .7);
+                        font-size: 18px;
+                    }
+
+                    &:last-child {
+                        border: none;
+                    }
+                }
+            }
+            .send-mail {
+                margin-top: 1.7rem;
+
+                form {
+                    .title {
+                        margin-bottom: .5rem;
+
+                        label {
+                            cursor: pointer;
+                        }
+                    }
+
+                    div {
+                        display: flex;
+                        gap: .6rem;
+                        // align-items: center;
+
+                        input {
+                            padding: 0 1rem;
+                            width: 60%;
+                            border-radius: 25px;
+                            border: 1px solid rgba($color: #000000, $alpha: .1);
+                            outline: none;
+                        }
+                    }
+                }
+            }
+        }
+        .soon-footer {
+            margin-top: 2.2rem;
+
+            .reseaux-sociaux {
+                display: flex;
+                gap: 1.5rem;
+
+                .plan-1 {
+                    @include flex-center;
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    background: $jaune;
+
+                    .plan-2 {
+                        @include flex-center;
+                        width: 30px;
+                        height: 30px;
+                        border-radius: 50%;
+                        padding: .3rem;
+                        background: black;
+
+                        .icon {
+                            color: $jaune;
+                        }
+                    }
+                }
+            }
+
+            p {
+                margin-top: 1rem;
+                color: rgba($color: #000000, $alpha: .7);
+            }
+        }
+    }
+    .soon-illustration {
+        border-radius: 30px;
+        overflow: hidden;
+        height: 100%;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }   
+}

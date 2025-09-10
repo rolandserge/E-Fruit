@@ -1,0 +1,183 @@
+@use "../setting" as * ;
+
+// header products container
+.header-product-container {
+    padding: 4em 3rem 0 3rem;
+
+    .subtitle {
+        font-size: 20px;
+        color: rgba($color: #000000, $alpha: .7);
+    }
+    .flex-action {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: .6em;
+
+        h2 {
+            font-weight: 600;
+            font-size: 35px;
+
+            span {
+                color: $vert;
+            }
+        }
+    }
+}
+
+.produit-vedette-container {
+
+    .best-seller-products {
+        // display: grid;
+        // grid-template-columns: repeat(4, 1fr);
+        // gap: 1em;
+        // margin: 3em 0;
+        padding: 4em 0 3em 3rem;
+
+    }
+}
+
+
+.card-product-model {
+    background: white;
+    padding: 1em;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px;
+
+    .header-product {
+        display: flex;
+        justify-content: space-between;
+
+        .reduction {
+            background: $vert;
+            height: max-content;
+            padding: .3em .7em;
+            color: white;
+            border-radius: 5px 20px 20px 5px;
+        }
+
+        .favoris {
+            height: 45px;
+            width: 45px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 1px solid $gris;
+            @include flex-center;
+        }
+        .active {
+            background: $jaune;
+            color: white;
+            border: none;
+        }
+    }
+    .image-product {
+        height: 30vh;
+        cursor: pointer;
+        @include flex-center;
+
+        img {
+            object-fit: contain;
+            width: 80%;
+            height: 80%;
+        }
+    }
+    .infos-product {
+
+        .info-1 {
+            display: flex;
+            justify-content: space-between;
+            margin: .5em 0;
+
+            span {
+                color: $vert;
+            }
+
+            .rating-note {
+                display: flex;
+                gap: .5em;
+
+                .icon {
+                    color: $jaune;
+                }
+                p {
+                    font-weight: 600;
+                }
+            }
+        }
+        .title-product {
+            margin-bottom: .5em;
+            a {
+               font-weight: 600;
+               font-size: 18px; 
+               color: black;
+               text-decoration: none;
+            }
+        }
+        .poid {
+            p {
+                color: rgba($color: #000000, $alpha: .5);
+            }
+        }
+        .price-action {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: .8em;
+
+            .price {
+                display: flex;
+                align-items: center;
+                gap: .7em;
+
+                .price-normal {
+                    font-weight: 600;
+                    font-size: 18px;
+                }
+                .reduction {
+                    color: rgba($color: #000000, $alpha: .5);
+                    font-size: 18px;
+                    text-decoration: line-through;
+                }
+            }
+            .action {
+                display: flex;
+                cursor: pointer;
+                border: none;
+                gap: .3em;
+                color: rgba($color: $vert, $alpha: .8);
+                background: rgba($color: $vert, $alpha: .1);
+                padding: .5em .8em;
+                border-radius: 20px;
+                align-items: center;
+
+                .icon {
+                    color: rgba($color: $vert, $alpha: .6);
+                }
+            }
+            .changeQuantity {
+                display: flex;
+                align-items: center;
+                
+                div {
+                    border: 1px solid $gris;
+                    width: 35px;
+                    height: 30px;
+                    @include flex-center;
+
+                    
+                    &:first-child {
+                        border-radius: 50% 0 0% 50%;
+                        cursor: pointer;
+                        border-right: none;
+                    }
+                    &:last-child {
+                        border-radius: 0 50% 50% 0;
+                        border-left: none;
+                        cursor: pointer;
+                    }
+                }
+
+            }
+        }
+    }
+}

@@ -1,0 +1,215 @@
+@use "../setting" as * ;
+
+footer {
+
+    .qualite-service {
+        display: flex;
+        justify-content: space-evenly;
+        padding: 6rem 1rem;
+
+        .card-service {
+            display: flex;
+            align-items: center;
+            gap: 1.2em;
+
+            .card-icon {
+                width: 35px;
+                height: 35px;
+                background: $jaune;
+                position: relative;
+                border-radius: 50%;
+
+                .icon {
+                    font-size: 4rem;
+                    position: absolute;
+                    // top: -.3em;
+                    // left: -.3em;
+                    left: -.1em;
+                    bottom: 0;
+                    z-index: 100;
+                    color: $vert;
+                }
+            }
+            .info {
+                p {
+                    font-weight: 600;
+                    font-size: 1.5rem;
+                }
+                span {
+                   color: rgba($color: #000000, $alpha: .8); 
+                }
+            }
+        }
+    }
+
+    .footer-page {
+        background-image: url("/assets/fond.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+
+        .overlay {
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            background: rgba($color: #f1f1f1, $alpha: .93);
+        }
+
+        .newsletter {
+            z-index: 10;
+            position: relative;
+            padding: 6em 1em;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            .title-news {
+                text-align: center;
+                font-size: 25px;
+            }
+
+            h3 {
+                width: 63%;
+                text-align: center;
+                font-size: 34px;
+                font-weight: 600;
+                margin: .3em 0;
+                span {
+                    color: $vert;
+                }
+            }
+
+            .form-news {
+                margin-top: 2.5em;
+                width: 40%;
+
+                form {
+                    display: flex;
+                    align-items: center;
+                    gap: .7em;
+
+                    input {
+                        border-radius: 25px;
+                        padding: 0 1.5em;
+                        width: 100%;
+                        height: 8vh;
+                        border: 2px solid #f1f1f1;
+                        outline: none;
+                    }
+                }
+            }
+        }
+
+        .footer-bas-page {
+            position: relative;
+            z-index: 10;
+            background: $vert;
+            margin: 1em;
+            border-radius: 15px;
+            padding: 4em 5em;
+
+            .footer-container {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+
+                .cards {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1.5em;
+
+                    p {
+                        color: white;
+                        font-weight: 600;
+                        font-size: 17px;
+                    }
+
+                    .card-logo {
+                        display: flex;
+                        align-items: center;
+                        gap: .4em;
+
+                        p {
+                            font-weight: 600;
+                            font-size: 22px;
+                        }
+                            
+                        .logo {
+                            width: 40px;
+                            height: 40px;
+                            @include flex-center;
+                            border-radius: 50%;
+                            background: $jaune;
+        
+                            .icon {
+                                color: $vert;
+                            }
+                        }
+                    }
+
+                    .descrip {
+                        p {
+                            font-weight: normal;
+                            color: rgba($color: #ffffff, $alpha: .6);
+                        }
+                    }
+
+                    .reseaux-sociaux {
+                        display: flex;
+                        gap: 1em;
+
+                        .plan-1 {
+                            background: rgba($color: #ffffff, $alpha: .2);
+                            height: 40px;
+                            width: 40px;
+                            border-radius: 50%;
+                            @include flex-center;
+
+                            .plan-2 {
+                                width: 25px;
+                                height: 25px;
+                                background: white;
+                                padding: .25em;
+                                border-radius: 50%;
+                                @include flex-center;
+
+                                .sociaux {
+                                    color: $vert;
+                                }
+                            }
+                        }
+                    }
+
+                    ul {
+                        list-style: none;
+                        display: flex;
+                        flex-direction: column;
+                        gap: .8em;
+
+                        li {
+                            color: rgba($color: #ffffff, $alpha: .6);
+                        }
+
+                        .nav-link {
+                            color: rgba($color: #ffffff, $alpha: .6);
+                            text-decoration: none;
+                        }
+                    }
+                }
+            }
+            
+            .footer-trait {
+                border: 1px solid rgba($color: $gris, $alpha: .1);
+                margin: 4em 0;
+            }
+
+            .copyright {
+                color: white;
+
+                span {
+                    color: $jaune
+                }
+            }
+        }
+    }
+}

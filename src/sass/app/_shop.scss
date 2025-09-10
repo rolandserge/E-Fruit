@@ -1,0 +1,112 @@
+@use "../setting" as * ;
+
+.shop-container {
+    padding: 3em 4rem;
+    display: grid;
+    grid-template-columns: 25% 75%;
+    gap: 1em;
+
+    .shop-filter-container {
+
+        input[type="checkbox"] {
+            accent-color: $vert;
+            height: 15px;
+            width: 15px;
+        }
+
+        input[type="radio"] {
+            accent-color: $vert;
+            height: 15px;
+            width: 15px;
+        }
+
+        .filter-title {
+            font-weight: 600;
+            font-size: 1.3rem;
+            margin-bottom: .7em;
+        }
+
+        .category-card {
+            border-bottom: 1px solid $gris;
+            border-top: 1px solid $gris;
+            padding: 1rem 0;
+
+            p {
+                font-weight: 600;
+                color: rgba($color: #000000, $alpha: .8);
+                margin-bottom: .5em;
+            }
+            .cat-items {
+                display: flex;
+                flex-direction: column;
+                gap: .3rem;
+                 
+                div {
+                    display: flex;
+                    align-items: center;
+                    gap: .5rem;
+                }
+                label {
+                    color: rgba($color: #000000, $alpha: .7);
+                }
+            }
+        }
+
+        .filter-model:last-child {
+            border: none;
+        }
+        .filter-model {
+            border-bottom: 1px solid $gris;
+            padding: 1rem 0;
+
+            p  {
+                font-weight: 600;
+                color: rgba($color: #000000, $alpha: .8);
+                margin-bottom: .5em;
+            }
+            .step {
+                display: flex;
+                flex-direction: column;
+                gap: .3rem;
+
+                input {
+                    accent-color: $vert;
+                    height: 8px;
+                }
+         
+                span {
+                    color: rgba($color: #000000, $alpha: .7);
+                }
+                
+            }
+
+            .filter-items {
+                display: flex;
+                flex-direction: column;
+                gap: .3rem;
+                 
+                div {
+                    display: flex;
+                    align-items: center;
+                    gap: .5rem;
+                }
+                .etoile {
+                    display: flex;
+                    align-items: center;
+                    gap: .5rem
+                }
+                label {
+                    color: rgba($color: #000000, $alpha: .7);
+                }
+            }
+        }
+    } 
+    .shop-product-container {
+
+        .container-product {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }        
+    }
+}

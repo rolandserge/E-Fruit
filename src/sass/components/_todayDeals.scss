@@ -1,0 +1,169 @@
+@use "../setting" as *;
+
+.offre-jour-section {
+    padding: 3em;
+
+    .content-deals {
+
+        .deals-today-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1em;
+            padding: 2.5em 0;
+
+            .card-deals {
+                border: 1px solid $gris;
+                box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px;
+                border-radius: 10px;
+                padding: .6em;
+                display: grid;
+                align-items: center;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1em;
+
+                .card-image {
+                    background: $gris;
+                    padding: .8em;
+
+                    .head {
+                        display: flex;
+                        justify-content: space-between;
+
+                        .deals {
+                            background: $vert;
+                            height: max-content;
+                            color: white;
+                            padding: .3em .7em;
+                            border-radius: 5px 20px 20px 5px;
+                        }
+                        .favoris {
+                            border: none;
+                            @include flex-center;
+                            height: 40px;
+                            width: 40px;
+                            background: white;
+                            border-radius: 50%;
+                            cursor: pointer;
+                        }
+                    }
+                    .image {
+                        margin-top: 1.5em;
+                        height: 40vh;
+                        @include flex-center;
+
+                        img {
+                            object-fit: contain;
+                            height: 100%;
+                        }
+                    }
+                }
+                .infos {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1em;
+
+                    .en-tete {
+                        span {
+                            color: $vert;
+                        }
+                        .name {
+                            font-size: 20px;
+                            font-weight: 600;
+                        }
+
+                        .price {
+                            display: flex;
+                            gap: 2em;
+
+                            p {
+                                font-size: 20px;
+                            }
+                            .normal {
+                                font-weight: 500;
+                            }
+                            .reduction {
+                                color: rgba($color: #000000, $alpha: .6);
+                                text-decoration: line-through;
+                            }
+                        }
+                    }
+                    .rating {
+                        display: flex;
+                        align-items: center;
+                        gap: .5rem;
+
+                        .icon {
+                            color: $jaune;
+                        }
+                        p {
+                            font-size: 22px;
+                            font-weight: 600;
+                        }
+                    }
+                    .descrip {
+                        p {
+                            color: rgba($color: #000000, $alpha: .6);
+                        }
+                    }
+                    button {
+                        width: max-content;
+                        display: flex;
+                        align-items: center;
+                        gap: .5em;
+                        border: none;
+                        background: rgba($color: $vert, $alpha: .1);
+                        padding: .4em .7em;
+                        border-radius: 20px;
+                        cursor: pointer;
+                        color: $vert;
+                    }
+                }
+            }
+        }
+
+        .weekly-deals {
+            display: grid;
+            grid-template-columns: 60% 40%;
+            grid-template-rows: fit-content(40%);
+            background: $vert;
+            padding-left: 3em;
+            border-radius: 15px;
+            margin: 3em 0;
+
+            .weekly-infos {
+                margin: 2.5em 0;
+                display: flex;
+                flex-direction: column;
+                height: max-content;
+                gap: .8em;
+
+                .title {
+                    font-size: 22px;
+                    color: $jaune;
+                }
+                h2 {
+                    color: white;
+                    font-weight: 500;
+                    font-size: 3rem;
+                    span {
+                        color: $jaune;
+                    }
+                }
+
+                p {
+                    color: rgba($color: white, $alpha: .7);
+                    margin-bottom: .9em;
+                }
+            }
+            .weekly-image {
+                max-height: 60vh;
+                width: 100%;
+                
+                img {
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+        }
+    }
+}

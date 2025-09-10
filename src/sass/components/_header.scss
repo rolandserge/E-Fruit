@@ -1,0 +1,161 @@
+@use "../setting" as *;
+
+
+// Mise en page du logo
+.logo {
+    display: flex;
+    align-items: center;
+    gap: .4em;
+    text-decoration: none;
+
+    p {
+        font-weight: 600;
+        color: black;
+    }
+    
+    .card-logo {
+        width: 40px;
+        height: 40px;
+        @include flex-center;
+        border-radius: 50%;
+        background: $jaune;
+
+        .icon {
+            color: $vert;
+        }
+    }
+}
+
+header {
+
+    .header-container {
+        background: $vert;
+
+        .header-content {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 1.3rem 0 1rem 0;
+
+            .search-bar {
+                position: relative;
+                display: flex;
+                // border: 1px solid grey;
+                border-radius: 8px;
+                overflow: hidden;
+
+                select {
+                    height: 6.5vh;
+                    padding: 0 .5em;
+                    outline: none;
+                    border-width: 0 1px 0 0;
+                    border-color: rgba($color: #f1f1f1, $alpha: .4);
+                    color: rgba($color: white, $alpha: .9);
+                    background: rgba($color: $gris, $alpha: .4);
+
+                    option {
+                        color: black;
+                        border: 1px solid red;
+                    }
+                }
+                input {
+                    height: 6.5vh;
+                    width: 350px;
+                    padding: 0 3em 0 1em;
+                    border: none;
+                    outline: none;
+                    color: white;
+                    background: rgba($color: #f1f1f1, $alpha: .4);
+
+                    &::placeholder {
+                        color: rgba($color: #f1f1f1, $alpha: .6);
+                    }
+                }
+
+                .search {
+                    position: absolute;
+                    right: .5em;
+                    top: 0;
+                    // border: 1px solid;
+                    height: 100%;
+                    @include flex-center;
+                }
+            }
+
+            .account-user {
+                // border: 1px solid;
+                display: flex;
+                gap: 1.8em;
+
+                .account {
+                    // border: 1px solid;
+                    display: flex;
+                    gap: .6em;
+
+                    .card-icon {
+                        
+                        .icon {
+                            height: 100%;
+                            font-size: 100px;
+                            color: white;
+                        }
+                    }
+                    .items {
+                        display: flex;
+                        flex-direction: column;
+                        span {
+                            font-weight: 550;
+                            font-size: .9em;
+                            color: white;
+                        }
+                        p {
+                            color: $jaune;
+                            font-size: .9em;
+                        }
+                    }
+                }
+            }
+        }
+        
+        nav {
+            padding: 1rem 0 1.5rem 0;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+
+            ul {
+                display: flex;
+                align-items: center;
+                gap: 2em;
+                list-style: none;
+
+                .browse-all {
+                    display: flex;
+                    gap: .5em;
+                    padding: .7em;
+                    border-radius: 5px;
+                    background: $jaune;
+                    cursor: pointer;
+                    font-weight: 600;
+                }
+                .nav-link {
+                    text-decoration: none;
+                    color: white;
+                    font-weight: 510;
+                }
+            }
+            .location {
+                display: flex;
+                gap: .5em;
+                padding: .7rem 1rem;
+                border-radius: 25px;
+                background: rgba($color: #f1f1f1, $alpha: .2);
+                color: white;
+
+                .icon {
+                    color: $jaune;
+                }
+            }
+        }
+    }
+}
